@@ -1,0 +1,11 @@
+РЕЗУЛЬТАТ потоков=1 время=225,2 с отзывов=600 запросов=444 ошибок=2 не загружено=0 по типам={HttpTimeoutException: request timed out=2}
+РЕЗУЛЬТАТ потоков=2 время=132,0 с отзывов=600 запросов=446 ошибок=4 не загружено=0 по типам={HttpTimeoutException: request timed out=4}
+РЕЗУЛЬТАТ потоков=4 время=56,5 с отзывов=600 запросов=444 ошибок=2 не загружено=0 по типам={HttpTimeoutException: request timed out=2}
+РЕЗУЛЬТАТ потоков=8 время=39,0 с отзывов=600 запросов=444 ошибок=2 не загружено=0 по типам={HttpTimeoutException: request timed out=2}
+РЕЗУЛЬТАТ потоков=16 время=40,2 с отзывов=600 запросов=444 ошибок=2 не загружено=0 по типам={500 - Internal Server Error=1, HttpTimeoutException: request timed out=1}
+
+
+
+2026-11-02 10:20:07.524 INFO  [com.example.lab3.Main.main()] Main - РЕЗУЛЬТАТ потоков=32 время=548,5 с отзывов=21710 запросов=18148 ошибок=1871 не загружено=67 по типам={404 - Not Found=15, 500 - Internal Server Error=1593, HttpConnectTimeoutException: HTTP connect timed out=16, HttpTimeoutException: request timed out=178, IOException: Connection reset=31, IOException: EOF reached while reading=31, SSLHandshakeException: Remote host terminated the handshake=7}
+2026-11-02 10:29:19.535 INFO  [com.example.lab3.Main.main()] Main - РЕЗУЛЬТАТ потоков=128 время=326,7 с отзывов=21650 запросов=17874 ошибок=1616 не загружено=43 по типам={404 - Not Found=15, 500 - Internal Server Error=1257, HttpConnectTimeoutException: HTTP connect timed out=1, HttpTimeoutException: request timed out=203, IOException: Connection reset=123, IOException: EOF reached while reading=6, IOException: closed=6, SSLHandshakeException: Remote host terminated the handshake=4, SocketTimeoutException: Read timeout=1}
+2026-11-02 11:35:37.393 INFO  [com.example.lab3.Main.main()] Main - РЕЗУЛЬТАТ потоков=362 время=200,9 с отзывов=21350 запросов=42334 ошибок=32626 не загружено=6414 по типам={404 - Not Found=7, 500 - Internal Server Error=4, HttpTimeoutException: request timed out=83, IOException: closed=1, IOException: too many concurrent streams=32530, SocketTimeoutException: Read timeout=1}
